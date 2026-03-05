@@ -1,0 +1,59 @@
+/* PAGE CONTAINER */
+.recipe-form-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* FORM */
+.recipe-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* FORM GROUP */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+/* LABEL */
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* INPUT + TEXTAREA + SELECT */
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* TEXTAREA */
+.form-group textarea {
+  resize: vertical;
+}
+
+/* SAVE BUTTON */
+.btn-save {
+  margin-top: 15px;
+  padding: 10px 16px;
+  border: none;
+  background-color: #1976d2;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-save:hover {
+  background-color: #0d5bb5;
+}

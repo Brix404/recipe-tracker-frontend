@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  background-color: #fafafa;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 40px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+/* Logo */
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Links container */
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+/* Links */
+
+.nav-links a {
+  font-weight: 500;
+  color: #444;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: #ff7a00;
+}
